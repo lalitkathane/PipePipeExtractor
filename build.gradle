@@ -16,7 +16,7 @@ allprojects {
         group = null
     }
     version 'v5.7.1'
-    group 'com.github.InfinityLoop1308.PipePipeExtractor'
+    group 'com.github.lalitkathane.PipePipeExtractor'
 
     repositories {
         mavenCentral()
